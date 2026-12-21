@@ -15,7 +15,7 @@ project:
   license: "Apache-2.0"
   responsible_maintainers: ["Bo Cowgill"]
 classification:
-  arxiv: ["math.OC"]
+  arxiv: ["econ.TH", "math.OC"]
   msc2020: ["91A15"]
 sources:
   - title: "Reducing uniform Nash equilibrium payoff existence in finite stochastic games to games with deterministic transitions and one unit prize per stage"
@@ -54,5 +54,10 @@ fidelity:
     The two declarations concern the reduction and the counterexample
     transfer. Universal equilibrium payoff existence remains open.
 review:
-  status: "unchecked"
-  notes: "Both submitted declarations and the full project were checked locally in Lean 4.35.0."
+  status: "author-reviewed"
+  reviewers: ["Bo Cowgill"]
+  notes: >-
+    Bo Cowgill reviewed the proof and formalized result as author.
+    Both submitted declarations and the full project were checked locally
+    in Lean 4.35.0 and passed Palomar's mechanical verification.
+    No independent external human review is documented.
